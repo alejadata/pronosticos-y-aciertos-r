@@ -1,0 +1,6 @@
+datos/
+.Rhistory
+.RData
+.Rproj.user
+*.Rproj
+Rplots.pdf
